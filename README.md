@@ -6,7 +6,7 @@
 
 **A little space for learning, creating and growing.**
 
-*Kolkata, India · B.Tech CSE (AI & ML)*
+* B.Tech CSE (AI & ML)*
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ### 🌷 About Me
 
-Hi! I'm **Rumki Dhar**, a first-year undergraduate student pursuing B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning at Sister Nivedita University.
+Hi! I'm **Rumki Dhar**, a student pursuing B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning .
 
 I'm at the beginning of my journey into technology, exploring the fascinating world of programming and discovering what I can create with it.
 
